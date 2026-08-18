@@ -1,0 +1,1074 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Makeover Salon | Premium Beauty & Hair Salon in Shahdara, Delhi</title>
+<meta name="description" content="Dream Makeover Salon - Premium beauty salon in Shahdara, Delhi. Haircut, Hair Color, Facials, Bridal Makeup. Rated 4.8 stars with 255+ reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+--gold:#C9A84C;--gold-light:#E8D5A3;--gold-dark:#A8883A;
+--mauve:#8B5E7B;--mauve-light:#B88AAB;--mauve-dark:#6B3F5E;
+--rose:#E8C4C4;--rose-light:#F5E6E6;
+--cream:#FDF8F4;--white:#FFFFFF;
+--dark:#1A1A1A;--dark-soft:#2D2D2D;
+--text:#3D3D3D;--text-light:#6B6B6B;
+--shadow-sm:0 2px 8px rgba(0,0,0,.06);
+--shadow-md:0 4px 20px rgba(0,0,0,.08);
+--shadow-lg:0 8px 40px rgba(0,0,0,.12);
+--shadow-xl:0 16px 60px rgba(0,0,0,.16);
+--radius-sm:8px;--radius-md:12px;--radius-lg:20px;--radius-xl:30px;
+--transition:.3s cubic-bezier(.4,0,.2,1);
+}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Poppins',sans-serif;color:var(--text);background:var(--cream);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5{font-family:'Playfair Display',serif;line-height:1.3;color:var(--dark)}
+a{text-decoration:none;color:inherit;transition:var(--transition)}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.section{padding:100px 0;scroll-margin-top:80px}
+.section-header{text-align:center;margin-bottom:60px}
+.section-label{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;position:relative;padding:0 20px}
+.section-label::before,.section-label::after{content:'';position:absolute;top:50%;width:30px;height:1px;background:var(--gold)}
+.section-label::before{left:-20px}
+.section-label::after{right:-20px}
+.section-title{font-size:clamp(2rem,4vw,3rem);margin-bottom:16px}
+.section-subtitle{font-size:1.05rem;color:var(--text-light);max-width:600px;margin:0 auto;font-weight:300}
+.gold-text{color:var(--gold)}
+.italic{font-style:italic}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .8s ease,transform .8s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(40px);transition:opacity .8s ease,transform .8s ease}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+.reveal-scale{opacity:0;transform:scale(.9);transition:opacity .8s ease,transform .8s ease}
+.reveal-scale.visible{opacity:1;transform:scale(1)}
+
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInDown{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+
+
+/* NAVBAR */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:20px 0;transition:var(--transition)}
+.navbar.scrolled{background:rgba(255,255,255,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:12px 0;box-shadow:var(--shadow-md)}
+.navbar .container{display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:12px}
+.nav-logo-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;color:var(--white)}
+.nav-logo-text{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:600;color:var(--white);transition:var(--transition)}
+.navbar.scrolled .nav-logo-text{color:var(--dark)}
+.nav-logo-sub{font-family:'Poppins',sans-serif;font-size:.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold-light);display:block;margin-top:-2px}
+.navbar.scrolled .nav-logo-sub{color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:32px;list-style:none}
+.nav-links li{list-style:none;position:relative}
+.nav-links li::before{display:none!important}
+.nav-links a{font-size:.9rem;font-weight:400;color:rgba(255,255,255,.85);letter-spacing:.5px;position:relative;padding:4px 0}
+.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--gold);transition:var(--transition)}
+.nav-links a:hover::after{width:100%}
+.nav-links a:hover{color:var(--gold-light)}
+.navbar.scrolled .nav-links a{color:var(--text)}
+.navbar.scrolled .nav-links a:hover{color:var(--gold)}
+.nav-cta{background:linear-gradient(135deg,var(--gold),var(--gold-dark))!important;color:var(--white)!important;padding:10px 24px!important;border-radius:var(--radius-xl)!important;font-weight:500!important;font-size:.85rem!important}
+.nav-cta::after{display:none!important}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 4px 20px rgba(201,168,76,.4)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;z-index:1001}
+.nav-toggle span{width:26px;height:2px;background:var(--white);border-radius:2px;transition:var(--transition)}
+.navbar.scrolled .nav-toggle span{background:var(--dark)}
+.nav-toggle.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.nav-toggle.active span:nth-child(2){opacity:0}
+.nav-toggle.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:999;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.nav-overlay.active{opacity:1;pointer-events:auto}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#1A1A1A 0%,#2D1F2D 50%,#1A1A1A 100%);overflow-x:clip}
+.hero-bg-pattern{position:absolute;inset:0;opacity:.05;background-image:radial-gradient(circle at 20% 50%,var(--gold) 1px,transparent 1px),radial-gradient(circle at 80% 20%,var(--gold) 1px,transparent 1px);background-size:60px 60px}
+.hero-glow{position:absolute;width:600px;height:600px;border-radius:50%;filter:blur(120px);opacity:.15}
+.hero-glow-1{background:var(--gold);top:-200px;right:-100px}
+.hero-glow-2{background:var(--mauve);bottom:-200px;left:-100px}
+.hero .container{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:2}
+.hero-content{padding:40px 0}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,76,.15);border:1px solid rgba(201,168,76,.3);padding:8px 20px;border-radius:var(--radius-xl);font-size:.8rem;font-weight:500;color:var(--gold-light);letter-spacing:1px;margin-bottom:28px;animation:fadeInDown 1s ease-out}
+.hero-badge svg{width:16px;height:16px}
+.hero-title{font-size:clamp(2.8rem,5.5vw,4.2rem);font-weight:700;color:var(--white);margin-bottom:20px;line-height:1.15;animation:fadeInUp 1s ease-out .2s both}
+.hero-title .highlight{background:linear-gradient(135deg,var(--gold),var(--gold-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-description{font-size:1.1rem;color:rgba(255,255,255,.65);font-weight:300;max-width:480px;margin-bottom:36px;line-height:1.8;animation:fadeInUp 1s ease-out .4s both}
+.hero-buttons{display:flex;gap:16px;flex-wrap:wrap;animation:fadeInUp 1s ease-out .6s both}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:var(--radius-xl);font-family:'Poppins',sans-serif;font-size:.95rem;font-weight:500;cursor:pointer;border:none;transition:var(--transition);letter-spacing:.3px}
+.btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--white);box-shadow:0 4px 20px rgba(201,168,76,.35)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(201,168,76,.5)}
+.btn-outline{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.3)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold-light);transform:translateY(-3px)}
+.btn-outline-dark{background:transparent;color:var(--dark);border:1.5px solid rgba(0,0,0,.2)}
+.btn-outline-dark:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px)}
+.btn-whatsapp{border-color:#25D366;color:#25D366}
+.btn-whatsapp:hover{background:#25D366;color:var(--white);border-color:#25D366;transform:translateY(-3px);box-shadow:0 4px 20px rgba(37,211,102,.35)}
+.btn svg{width:18px;height:18px}
+.hero-stats{display:flex;gap:40px;margin-top:50px;padding-top:40px;border-top:1px solid rgba(255,255,255,.1);animation:fadeInUp 1s ease-out .8s both}
+.hero-stat-value{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--gold)}
+.hero-stat-label{font-size:.8rem;color:rgba(255,255,255,.5);margin-top:4px;letter-spacing:.5px}
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center;animation:fadeIn 1.2s ease-out .4s both;overflow:visible}
+.hero-image-wrapper{position:relative;width:100%;max-width:480px;overflow:visible}
+.hero-image-main{width:100%;aspect-ratio:3/4;border-radius:var(--radius-lg);overflow:hidden;position:relative;background:linear-gradient(135deg,rgba(139,94,123,.3),rgba(201,168,76,.2))}
+.hero-image-main img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-image-main .hero-img-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#2D1F2D 0%,#3D2A3D 50%,#2D1F2D 100%);color:var(--gold-light);font-size:4rem;gap:16px}
+.hero-img-placeholder span{font-family:'Playfair Display',serif;font-size:1rem;letter-spacing:2px;text-transform:uppercase;opacity:.7}
+.hero-float-card{position:absolute;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-radius:var(--radius-md);padding:16px 20px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:12px;animation:float 4s ease-in-out infinite}
+.hero-float-card.card-1{bottom:40px;left:-40px}
+.hero-float-card.card-2{bottom:140px;right:-30px;animation-delay:2s}
+.hero-float-icon{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.hero-float-icon.gold{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--white)}
+.hero-float-icon.mauve{background:linear-gradient(135deg,var(--mauve),var(--mauve-light));color:var(--white)}
+
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-content p{margin-bottom:16px}
+.about-rating{margin-bottom:28px}
+.rating-badge{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(135deg,#FFF9E6,#FFF3CC);padding:14px 24px;border-radius:var(--radius-md);border:1px solid rgba(201,168,76,.2)}
+.rating-number{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--gold)}
+.rating-stars{color:var(--gold);font-size:1.1rem;letter-spacing:2px}
+.rating-count{font-size:.85rem;color:var(--text-light)}
+.about-features{display:flex;gap:24px;flex-wrap:wrap}
+.about-feature{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:500;color:var(--text)}
+.about-feature-icon{width:28px;height:28px;background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem}
+.about-visual{position:relative}
+.about-image-card{width:100%;aspect-ratio:4/5;border-radius:var(--radius-lg);overflow:hidden;position:relative}
+.about-img-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--rose-light) 0%,var(--cream) 50%,var(--rose-light) 100%);color:var(--gold);gap:16px}
+.about-img-placeholder span{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;opacity:.6}
+.about-experience-badge{position:absolute;top:-20px;right:-20px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--white);padding:20px 28px;border-radius:var(--radius-lg);text-align:center;box-shadow:var(--shadow-lg)}
+.exp-number{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700}
+.exp-text{font-size:.8rem;opacity:.9;line-height:1.4}
+
+
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.service-card{background:var(--white);border-radius:var(--radius-lg);padding:32px 24px;text-align:center;transition:var(--transition);border:1px solid rgba(0,0,0,.04);position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--mauve));transform:scaleX(0);transition:var(--transition);transform-origin:left}
+.service-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}
+.service-card:hover::before{transform:scaleX(1)}
+.service-icon{width:64px;height:64px;margin:0 auto 20px;background:linear-gradient(135deg,var(--cream),var(--rose-light));border-radius:50%;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.service-icon svg{width:28px;height:28px;color:var(--gold)}
+.service-card:hover .service-icon{background:linear-gradient(135deg,var(--gold),var(--gold-dark));transform:scale(1.1)}
+.service-card:hover .service-icon svg{color:var(--white)}
+.service-card h4{font-size:1.05rem;margin-bottom:8px}
+.service-card p{font-size:.85rem;color:var(--text-light);line-height:1.6}
+
+
+/* WHY CHOOSE US */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.why-card{background:var(--cream);border-radius:var(--radius-lg);padding:36px 28px;text-align:center;transition:var(--transition);border:1px solid rgba(0,0,0,.03)}
+.why-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);background:var(--white)}
+.why-icon-wrap{width:72px;height:72px;margin:0 auto 20px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));border-radius:50%;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.why-card:hover .why-icon-wrap{transform:scale(1.1) rotate(5deg)}
+.why-icon{font-size:1.8rem}
+.why-card h4{font-size:1.1rem;margin-bottom:10px}
+.why-card p{font-size:.9rem;color:var(--text-light);line-height:1.7}
+
+/* GALLERY */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.gallery-item{position:relative;border-radius:var(--radius-lg);overflow:hidden;cursor:pointer;aspect-ratio:4/3;transition:var(--transition)}
+.gallery-item:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.gallery-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.gallery-placeholder svg{color:rgba(255,255,255,.6);transition:var(--transition)}
+.gallery-item:hover .gallery-placeholder svg{transform:scale(1.2)}
+.gallery-overlay{position:absolute;bottom:0;left:0;right:0;padding:24px;background:linear-gradient(transparent,rgba(0,0,0,.7));transform:translateY(100%);transition:var(--transition)}
+.gallery-item:hover .gallery-overlay{transform:translateY(0)}
+.gallery-overlay h4{color:var(--white);font-size:1.1rem;margin-bottom:4px}
+.gallery-overlay p{color:rgba(255,255,255,.7);font-size:.85rem}
+
+/* LIGHTBOX */
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:2000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.lightbox.active{opacity:1;pointer-events:auto}
+.lightbox-close{position:absolute;top:24px;right:24px;background:none;border:none;color:var(--white);font-size:2.5rem;cursor:pointer;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:var(--transition)}
+.lightbox-close:hover{background:rgba(255,255,255,.1)}
+.lightbox-content{max-width:600px;width:90%;text-align:center}
+.lightbox-placeholder{padding:60px 40px;border-radius:var(--radius-lg);background:linear-gradient(135deg,var(--mauve-dark),var(--dark-soft));color:var(--gold-light);overflow:hidden;position:relative}
+.lightbox-placeholder img{width:100%;max-height:400px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:20px}
+.lightbox-placeholder svg{margin:0 auto 20px}
+.lightbox-placeholder h3{font-size:1.4rem;margin-bottom:8px;color:var(--white)}
+
+
+/* REVIEWS */
+.reviews-summary{margin-bottom:48px}
+.reviews-big-rating{text-align:center;padding:40px;background:linear-gradient(135deg,#FFF9E6,#FFF3CC);border-radius:var(--radius-lg);border:1px solid rgba(201,168,76,.2)}
+.big-rating-number{font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;color:var(--gold);line-height:1}
+.big-rating-stars{font-size:1.5rem;color:var(--gold);letter-spacing:4px;margin:8px 0}
+.big-rating-text{font-size:.95rem;color:var(--text-light)}
+.reviews-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.review-card{background:var(--cream);border-radius:var(--radius-lg);padding:28px;border:1px solid rgba(0,0,0,.03);transition:var(--transition)}
+.review-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);background:var(--white)}
+.review-header{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.review-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-dark));display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;color:var(--white);flex-shrink:0}
+.review-name{font-weight:600;font-size:.95rem}
+.review-meta{font-size:.8rem;color:var(--gold);letter-spacing:.5px}
+.review-text{font-size:.9rem;color:var(--text-light);line-height:1.8;font-style:italic}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact-card{display:flex;gap:16px;padding:20px;background:var(--cream);border-radius:var(--radius-md);margin-bottom:16px;border:1px solid rgba(0,0,0,.03);transition:var(--transition)}
+.contact-card:hover{box-shadow:var(--shadow-sm);transform:translateY(-2px)}
+.contact-card-icon{width:48px;height:48px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.contact-card-icon svg{width:22px;height:22px;color:var(--white)}
+.contact-card h4{font-size:.95rem;margin-bottom:4px}
+.contact-card p{font-size:.88rem;color:var(--text-light);line-height:1.6}
+
+/* APPOINTMENT */
+.appointment-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+.appointment-form{background:var(--white);border-radius:var(--radius-lg);padding:36px;box-shadow:var(--shadow-md);border:1px solid rgba(0,0,0,.04)}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;font-size:.85rem;font-weight:500;color:var(--text);margin-bottom:8px}
+.form-group input,.form-group select{width:100%;padding:14px 18px;border:1.5px solid rgba(0,0,0,.08);border-radius:var(--radius-sm);font-family:'Poppins',sans-serif;font-size:.9rem;color:var(--text);background:var(--cream);transition:var(--transition);outline:none;-webkit-appearance:none;-moz-appearance:none;appearance:none}
+.form-group select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236B6B6B' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+.form-group input:focus,.form-group select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,.15);background:var(--white)}
+.form-group input::placeholder{color:var(--text-lighter)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.appointment-info-card{background:var(--white);border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow-sm);border:1px solid rgba(0,0,0,.04)}
+
+/* FOOTER */
+.footer{background:var(--dark);padding:80px 0 0;color:rgba(255,255,255,.7)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand p{margin-top:16px}
+.footer-social{display:flex;gap:12px;margin-top:20px}
+.social-link{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:var(--transition);color:rgba(255,255,255,.6)}
+.social-link:hover{background:var(--gold);color:var(--white);transform:translateY(-3px)}
+.social-link svg{width:18px;height:18px}
+.footer-links-col h4{color:var(--white);font-size:1rem;margin-bottom:20px;font-family:'Poppins',sans-serif}
+.footer-links-col ul{list-style:none}
+.footer-links-col li{margin-bottom:10px}
+.footer-links-col a{color:rgba(255,255,255,.5);font-size:.88rem;transition:var(--transition)}
+.footer-links-col a:hover{color:var(--gold)}
+.footer-bottom{text-align:center;padding:24px 0;font-size:.85rem;color:rgba(255,255,255,.4)}
+
+/* FORM SUCCESS */
+.form-success{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:3000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.form-success.active{opacity:1;pointer-events:auto}
+.form-success-content{background:var(--white);border-radius:var(--radius-lg);padding:48px;text-align:center;max-width:400px;width:90%;transform:scale(.9);transition:transform .3s ease}
+.form-success.active .form-success-content{transform:scale(1)}
+.form-success-icon{width:72px;height:72px;margin:0 auto 20px;background:linear-gradient(135deg,#22C55E,#16A34A);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;color:var(--white)}
+.form-success-content h3{font-size:1.4rem;margin-bottom:8px}
+.form-success-content p{color:var(--text-light);font-size:.95rem}
+.form-error{color:#DC2626;font-size:.78rem;margin-top:6px;display:none;font-weight:500}
+.form-group.has-error input,.form-group.has-error select{border-color:#DC2626;box-shadow:0 0 0 3px rgba(220,38,38,.12)}
+.form-group.has-error .form-error{display:block}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+.services-grid{grid-template-columns:repeat(3,1fr)}
+.hero .container{grid-template-columns:1fr;text-align:center}
+.hero-description{margin:0 auto 36px}
+.hero-buttons{justify-content:center}
+.hero-stats{justify-content:center}
+.hero-visual{display:none}
+.footer-grid{grid-template-columns:1fr 1fr}
+.about-experience-badge{position:relative;top:auto;right:auto;display:inline-block;margin-top:16px}
+.about-visual{display:flex;flex-direction:column;align-items:center}
+.about-image-card{max-width:400px}
+}
+@media(max-width:768px){
+.section{padding:70px 0}
+.nav-links{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--white);flex-direction:column;justify-content:center;gap:24px;transition:var(--transition);box-shadow:var(--shadow-xl);z-index:1001}
+.nav-links.active{right:0}
+.nav-links a{color:var(--text)!important;font-size:1.1rem}
+.nav-links a:hover{color:var(--gold)!important}
+.nav-links .nav-cta{background:linear-gradient(135deg,var(--gold),var(--gold-dark))!important;color:var(--white)!important;padding:12px 28px!important;border-radius:var(--radius-xl)!important;display:inline-block!important;margin-top:8px}
+.nav-toggle{display:flex}
+.services-grid{grid-template-columns:repeat(2,1fr)}
+.why-grid{grid-template-columns:repeat(2,1fr)}
+.gallery-grid{grid-template-columns:repeat(2,1fr)}
+.reviews-grid{grid-template-columns:1fr}
+.contact-grid{grid-template-columns:1fr}
+.appointment-grid{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:1fr}
+.about-grid{grid-template-columns:1fr}
+.hero-stats{gap:24px}
+.hero-float-card{display:none}
+.about-experience-badge{position:relative;top:auto;right:auto;display:inline-block;margin-top:16px}
+.about-visual{display:flex;flex-direction:column;align-items:center}
+.about-image-card{max-width:400px}
+.contact-map iframe{height:300px}
+}
+@media(max-width:480px){
+.services-grid{grid-template-columns:1fr}
+.why-grid{grid-template-columns:1fr}
+.gallery-grid{grid-template-columns:1fr}
+.hero-title{font-size:2.2rem}
+.hero-buttons{flex-direction:column;align-items:center}
+.hero-buttons .btn{width:100%;justify-content:center}
+.form-row{grid-template-columns:1fr}
+.hero-stats{flex-direction:column;align-items:center;gap:16px}
+.hero-badge{font-size:.7rem;padding:6px 16px}
+.hero-description{font-size:1rem}
+.section-title{font-size:1.8rem}
+.appointment-form{padding:24px}
+.appointment-info-card{padding:24px}
+.footer-grid{gap:28px}
+.about-rating .rating-badge{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+<div class="container">
+<a href="#hero" class="nav-logo">
+<div class="nav-logo-icon">D</div>
+<div>
+<div class="nav-logo-text">Dream Makeover</div>
+<span class="nav-logo-sub">Premium Salon</span>
+</div>
+</a>
+<ul class="nav-links" id="navLinks">
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#why-us">Why Us</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#appointment" class="nav-cta">Book Now</a></li>
+</ul>
+<div class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+<span></span><span></span><span></span>
+</div>
+</div>
+</nav>
+<div class="nav-overlay" id="navOverlay"></div>
+<!-- HERO -->
+<section class="hero" id="hero">
+<div class="hero-bg-pattern"></div>
+<div class="hero-glow hero-glow-1"></div>
+<div class="hero-glow hero-glow-2"></div>
+<div class="container">
+<div class="hero-content">
+<div class="hero-badge">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+Rated 4.8/5 &#9733; &bull; 255 Reviews
+</div>
+<h1 class="hero-title">
+Your Beauty,<br>Our <span class="highlight">Passion</span>
+</h1>
+<p class="hero-description">
+Experience the art of beauty at Dream Makeover Salon. We blend premium products, expert artistry, and personalized care to create your perfect look.
+</p>
+<div class="hero-buttons">
+<a href="#appointment" class="btn btn-primary">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+Book Appointment
+</a>
+<a href="tel:+918860788535" class="btn btn-outline">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+Call Now
+</a>
+</div>
+<div class="hero-stats">
+<div>
+<div class="hero-stat-value">4.8 &#9733;</div>
+<div class="hero-stat-label">Google Rating</div>
+</div>
+<div>
+<div class="hero-stat-value">255+</div>
+<div class="hero-stat-label">Happy Clients</div>
+</div>
+<div>
+<div class="hero-stat-value">10+</div>
+<div class="hero-stat-label">Years Experience</div>
+</div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="hero-image-wrapper">
+<div class="hero-image-main">
+<img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&h=800&fit=crop&crop=center" alt="Dream Makeover Salon Interior" loading="eager">
+</div>
+<div class="hero-float-card card-1">
+<div class="hero-float-icon gold">&#9733;</div>
+<div>
+<div style="font-weight:600;font-size:.9rem;color:#1A1A1A">4.8 Rating</div>
+<div style="font-size:.75rem;color:#6B6B6B">255+ Reviews</div>
+</div>
+</div>
+<div class="hero-float-card card-2">
+<div class="hero-float-icon mauve">&#10003;</div>
+<div>
+<div style="font-weight:600;font-size:.9rem;color:#1A1A1A">Premium Care</div>
+<div style="font-size:.75rem;color:#6B6B6B">Expert Stylists</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ABOUT -->
+<section class="section" id="about" style="background:var(--white)">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">About Us</div>
+<h2 class="section-title">Welcome to <span class="gold-text italic">Dream Makeover</span></h2>
+</div>
+<div class="about-grid">
+<div class="about-content reveal-left">
+<h3 style="font-size:1.8rem;margin-bottom:20px">Where Beauty Meets <span class="gold-text italic">Excellence</span></h3>
+<p style="margin-bottom:16px;color:var(--text-light)">At Dream Makeover Salon, we believe every individual deserves to feel confident and beautiful. Located in the heart of Shahdara, Delhi, our salon is a sanctuary of style and relaxation where artistry meets precision.</p>
+<p style="margin-bottom:24px;color:var(--text-light)">Our team of skilled professionals is dedicated to delivering personalized beauty experiences using only premium products and the latest techniques. From everyday grooming to bridal transformations, we craft every service with care.</p>
+
+<div class="about-features">
+<div class="about-feature">
+<div class="about-feature-icon">&#10003;</div>
+<span>Premium Products</span>
+</div>
+<div class="about-feature">
+<div class="about-feature-icon">&#10003;</div>
+<span>Expert Stylists</span>
+</div>
+<div class="about-feature">
+<div class="about-feature-icon">&#10003;</div>
+<span>Hygienic Space</span>
+</div>
+</div>
+</div>
+<div class="about-visual reveal-right">
+<div class="about-image-card">
+<div class="about-img-placeholder">
+<img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=500&h=625&fit=crop&crop=center" alt="Dream Makeover Salon Interior" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+<span style="position:absolute;bottom:20px;left:20px;background:rgba(0,0,0,.6);color:var(--white);padding:8px 16px;border-radius:var(--radius-sm);font-size:.85rem;letter-spacing:1px">Est. 2014</span>
+</div>
+</div>
+<div class="about-experience-badge">
+<div class="exp-number">10+</div>
+<div class="exp-text">Years of<br>Excellence</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SERVICES -->
+<section class="section" id="services">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Our Services</div>
+<h2 class="section-title">Premium Beauty <span class="gold-text italic">Services</span></h2>
+<p class="section-subtitle">Indulge in our wide range of expert beauty treatments designed to enhance your natural elegance</p>
+</div>
+<div class="services-grid">
+<div class="service-card reveal" style="transition-delay:.05s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 7h-3a2 2 0 01-2-2V2"/><path d="M9 18a2 2 0 01-2-2V4a2 2 0 012-2h7l4 4v10a2 2 0 01-2 2h-1"/><path d="M3 7.6v12.8A1.6 1.6 0 004.6 22h9.8"/></svg></div>
+<h4>Haircut & Styling</h4>
+<p>Expert cuts and styling tailored to your face shape and personal style</p>
+</div>
+<div class="service-card reveal" style="transition-delay:.1s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+<h4>Hair Color</h4>
+<p>Vibrant, long-lasting color treatments from global brands for a stunning look</p>
+</div>
+<div class="service-card reveal" style="transition-delay:.15s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+<h4>Hair Spa</h4>
+<p>Deep conditioning treatments to rejuvenate, nourish and restore hair health</p>
+</div>
+<div class="service-card reveal" style="transition-delay:.2s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg></div>
+<h4>Facial</h4>
+<p>Rejuvenating facials that restore your skin's natural glow and radiance</p>
+</div>
+<div class="service-card reveal" style="transition-delay:.25s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+<h4>Cleanup</h4>
+<p>Deep cleansing treatments for fresh, clear and glowing skin</p>
+</div>
+<div class="service-card reveal" style="transition-delay:.3s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+<h4>Makeup</h4>
+<p>Professional makeup artistry for parties, events and everyday glamour</p>
+</div>
+<div class="service-card reveal" style="transition-delay:.35s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+<h4>Bridal Makeup</h4>
+<p>Exquisite bridal looks that make your special day truly unforgettable</p>
+</div>
+<div class="service-card reveal" style="transition-delay:.4s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 6v4"/></svg></div>
+<h4>Manicure & Pedicure</h4>
+<p>Pamper your hands and feet with our luxurious spa manicure and pedicure</p>
+</div>
+<div class="service-card reveal" style="transition-delay:.45s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 9V5a3 3 0 00-6 0v4"/><path d="M18 9h2a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V11a2 2 0 012-2h2"/><path d="M12 14v3"/></svg></div>
+<h4>Waxing</h4>
+<p>Gentle and effective waxing services for smooth, hair-free skin</p>
+</div>
+<div class="service-card reveal" style="transition-delay:.5s">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
+<h4>Other Services</h4>
+<p>Threading, tinting, bleach, and many more specialized beauty treatments</p>
+</div>
+</div>
+</div>
+</section>
+<!-- WHY CHOOSE US -->
+<section class="section" id="why-us" style="background:var(--white)">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Why Choose Us</div>
+<h2 class="section-title">The <span class="gold-text italic">Dream Makeover</span> Difference</h2>
+<p class="section-subtitle">We go beyond beauty treatments to deliver an experience that keeps you coming back</p>
+</div>
+<div class="why-grid">
+<div class="why-card reveal" style="transition-delay:.05s">
+<div class="why-icon-wrap">
+<div class="why-icon">&#127913;</div>
+</div>
+<h4>Professional Service</h4>
+<p>Every treatment is performed by trained professionals committed to perfection</p>
+</div>
+<div class="why-card reveal" style="transition-delay:.1s">
+<div class="why-icon-wrap">
+<div class="why-icon">&#128105;&#8205;&#128187;</div>
+</div>
+<h4>Experienced Staff</h4>
+<p>Our team brings over a decade of expertise in beauty and hairstyling</p>
+</div>
+<div class="why-card reveal" style="transition-delay:.15s">
+<div class="why-icon-wrap">
+<div class="why-icon">&#9986;</div>
+</div>
+<h4>Hygienic Environment</h4>
+<p>We maintain the highest standards of cleanliness and hygiene at all times</p>
+</div>
+<div class="why-card reveal" style="transition-delay:.2s">
+<div class="why-icon-wrap">
+<div class="why-icon">&#128142;</div>
+</div>
+<h4>Premium Products</h4>
+<p>We use only top-tier, internationally recognized beauty products</p>
+</div>
+<div class="why-card reveal" style="transition-delay:.25s">
+<div class="why-icon-wrap">
+<div class="why-icon">&#128151;</div>
+</div>
+<h4>Customer Satisfaction</h4>
+<p>Your happiness is our priority, with a 4.8-star rating to prove it</p>
+</div>
+<div class="why-card reveal" style="transition-delay:.3s">
+<div class="why-icon-wrap">
+<div class="why-icon">&#128205;</div>
+</div>
+<h4>Convenient Location</h4>
+<p>Easily accessible at Main 100 Ft Road, Shahdara, Delhi</p>
+</div>
+</div>
+</div>
+</section>
+<!-- GALLERY -->
+<section class="section" id="gallery">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Gallery</div>
+<h2 class="section-title">Our <span class="gold-text italic">Work</span></h2>
+<p class="section-subtitle">A glimpse into the transformations and artistry at Dream Makeover Salon</p>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item reveal-scale" style="transition-delay:.05s" data-color="linear-gradient(135deg,#8B5E7B,#C9A84C)">
+<div class="gallery-placeholder">
+<img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&h=450&fit=crop&crop=center" alt="Hair Styling" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+</div>
+<div class="gallery-overlay">
+<h4>Hair Styling</h4>
+<p>Premium cuts & blow dry</p>
+</div>
+</div>
+<div class="gallery-item reveal-scale" style="transition-delay:.1s" data-color="linear-gradient(135deg,#C9A84C,#E8D5A3)">
+<div class="gallery-placeholder">
+<img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=600&h=450&fit=crop&crop=center" alt="Bridal Makeup" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+</div>
+<div class="gallery-overlay">
+<h4>Bridal Makeup</h4>
+<p>Stunning bridal transformations</p>
+</div>
+</div>
+<div class="gallery-item reveal-scale" style="transition-delay:.15s" data-color="linear-gradient(135deg,#6B3F5E,#8B5E7B)">
+<div class="gallery-placeholder">
+<img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=600&h=450&fit=crop&crop=center" alt="Hair Color" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+</div>
+<div class="gallery-overlay">
+<h4>Hair Color</h4>
+<p>Vibrant color treatments</p>
+</div>
+</div>
+<div class="gallery-item reveal-scale" style="transition-delay:.2s" data-color="linear-gradient(135deg,#E8C4C4,#C9A84C)">
+<div class="gallery-placeholder">
+<img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&h=450&fit=crop&crop=center" alt="Facial Treatment" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+</div>
+<div class="gallery-overlay">
+<h4>Facial Treatment</h4>
+<p>Glow-enhancing facials</p>
+</div>
+</div>
+<div class="gallery-item reveal-scale" style="transition-delay:.25s" data-color="linear-gradient(135deg,#C9A84C,#8B5E7B)">
+<div class="gallery-placeholder">
+<img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600&h=450&fit=crop&crop=center" alt="Party Makeup" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+</div>
+<div class="gallery-overlay">
+<h4>Party Makeup</h4>
+<p>Glamorous event looks</p>
+</div>
+</div>
+<div class="gallery-item reveal-scale" style="transition-delay:.3s" data-color="linear-gradient(135deg,#A8883A,#E8C4C4)">
+<div class="gallery-placeholder">
+<img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&h=450&fit=crop&crop=center" alt="Nail Art" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+</div>
+<div class="gallery-overlay">
+<h4>Nail Art</h4>
+<p>Creative manicure designs</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+<button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+<div class="lightbox-content">
+<div class="lightbox-placeholder">
+<img id="lightboxImg" src="" alt="" style="display:none">
+<h3 id="lightboxTitle">Gallery Image</h3>
+<p id="lightboxDesc" style="color:rgba(255,255,255,.7)"></p>
+</div>
+</div>
+</div>
+<!-- REVIEWS -->
+<section class="section" id="reviews" style="background:var(--white)">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Reviews</div>
+<h2 class="section-title">What Our <span class="gold-text italic">Clients</span> Say</h2>
+</div>
+<div class="reviews-summary reveal">
+<div class="reviews-big-rating">
+<div class="big-rating-number">4.8</div>
+<div class="big-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<div class="big-rating-text">Based on 255 Google Reviews</div>
+</div>
+</div>
+<div class="reviews-grid">
+<div class="review-card reveal" style="transition-delay:.05s">
+<div class="review-header">
+<div class="review-avatar">R</div>
+<div>
+<div class="review-name">Riya Sharma</div>
+<div class="review-meta">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; Google</div>
+</div>
+</div>
+<p class="review-text">Amazing experience at Dream Makeover! The hairstylist understood exactly what I wanted. The ambiance is luxurious and the staff is very professional. Highly recommended!</p>
+</div>
+<div class="review-card reveal" style="transition-delay:.1s">
+<div class="review-header">
+<div class="review-avatar" style="background:linear-gradient(135deg,var(--mauve),var(--mauve-light))">P</div>
+<div>
+<div class="review-name">Priya Gupta</div>
+<div class="review-meta">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; Google</div>
+</div>
+</div>
+<p class="review-text">Got my bridal makeup done here and it was absolutely perfect! Everyone complimented my look. The team is very skilled and uses premium products. Worth every penny!</p>
+</div>
+<div class="review-card reveal" style="transition-delay:.15s">
+<div class="review-header">
+<div class="review-avatar" style="background:linear-gradient(135deg,var(--gold),var(--gold-light))">A</div>
+<div>
+<div class="review-name">Ananya Singh</div>
+<div class="review-meta">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; Google</div>
+</div>
+</div>
+<p class="review-text">Best salon in Shahdara! I have been coming here for over 2 years. The hair spa and facials are excellent. Very hygienic and the staff is friendly and welcoming.</p>
+</div>
+<div class="review-card reveal" style="transition-delay:.2s">
+<div class="review-header">
+<div class="review-avatar" style="background:linear-gradient(135deg,var(--rose),#d4a0a0)">S</div>
+<div>
+<div class="review-name">Sneha Verma</div>
+<div class="review-meta">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; Google</div>
+</div>
+</div>
+<p class="review-text">Love this place! The manicure and pedicure services are top-notch. The salon has a very premium feel and the pricing is reasonable for the quality of service you get.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT / LOCATION -->
+<section class="section" id="contact">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Contact Us</div>
+<h2 class="section-title">Find <span class="gold-text italic">Us</span></h2>
+<p class="section-subtitle">Visit us at our premium salon location in the heart of Shahdara, Delhi</p>
+</div>
+<div class="contact-grid">
+<div class="contact-info reveal-left">
+<div class="contact-card">
+<div class="contact-card-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+</div>
+<div>
+<h4>Our Address</h4>
+<p>631/1, Main 100 Ft Road, Nathu Colony Chowk, Above Relaxo Showroom, Opposite Bajaj Eye Hospital, Shahdara, Delhi - 110032</p>
+</div>
+</div>
+<div class="contact-card">
+<div class="contact-card-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+</div>
+<div>
+<h4>Phone Number</h4>
+<p><a href="tel:+918860788535" style="color:var(--gold);font-weight:500">08860788535</a></p>
+</div>
+</div>
+<div class="contact-card">
+<div class="contact-card-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+</div>
+<div>
+<h4>Working Hours</h4>
+<p>Mon - Sun: 9:00 AM - 9:00 PM</p>
+</div>
+</div>
+<div class="contact-card">
+<div class="contact-card-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+</div>
+<div>
+<h4>Plus Code</h4>
+<p>M7QX+PJ, Delhi</p>
+</div>
+</div>
+<a href="https://www.google.com/maps/search/?api=1&query=M7QX+PJ+Delhi" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:16px">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+Get Directions
+</a>
+</div>
+<div class="contact-map reveal-right">
+<iframe
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.674!2d77.29!3d28.67!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDQwJzEyLjAiTiA3N8KwMTcnMjQuMCJF!5e0!3m2!1sen!2sin!4v1"
+width="100%"
+height="450"
+style="border:0;border-radius:var(--radius-lg);width:100%"
+allowfullscreen=""
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade"
+title="Dream Makeover Salon Location"
+></iframe>
+</div>
+</div>
+</div>
+</section>
+<!-- APPOINTMENT -->
+<section class="section" id="appointment" style="background:var(--cream)">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Book Now</div>
+<h2 class="section-title">Book Your <span class="gold-text italic">Appointment</span></h2>
+<p class="section-subtitle">Schedule your visit and let us create your perfect look</p>
+</div>
+<div class="appointment-grid">
+<div class="appointment-form-wrap reveal-left">
+<form class="appointment-form" id="appointmentForm" onsubmit="handleSubmit(event)">
+<div class="form-group">
+<label for="name">Full Name</label>
+<input type="text" id="name" name="name" placeholder="Enter your full name" required>
+<div class="form-error">Please enter your full name</div>
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required pattern="[0-9]{10}">
+<div class="form-error">Please enter a valid 10-digit phone number</div>
+</div>
+<div class="form-group">
+<label for="service">Select Service</label>
+<select id="service" name="service" required>
+<option value="" disabled selected>Choose a service</option>
+<option value="Haircut & Styling">Haircut & Styling</option>
+<option value="Hair Color">Hair Color</option>
+<option value="Hair Spa">Hair Spa</option>
+<option value="Facial">Facial</option>
+<option value="Cleanup">Cleanup</option>
+<option value="Makeup">Makeup</option>
+<option value="Bridal Makeup">Bridal Makeup</option>
+<option value="Manicure & Pedicure">Manicure & Pedicure</option>
+<option value="Waxing">Waxing</option>
+<option value="Other">Other</option>
+</select>
+<div class="form-error">Please select a service</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="date">Preferred Date</label>
+<input type="date" id="date" name="date" required>
+<div class="form-error">Please select a date</div>
+</div>
+<div class="form-group">
+<label for="time">Preferred Time</label>
+<input type="time" id="time" name="time" required>
+<div class="form-error">Please select a time</div>
+</div>
+</div>
+<button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+Book Appointment
+</button>
+</form>
+</div>
+<div class="appointment-side reveal-right">
+<div class="appointment-info-card">
+<h3 style="margin-bottom:16px">Prefer to <span class="gold-text italic">Call</span>?</h3>
+<p style="color:var(--text-light);margin-bottom:24px">You can also book your appointment by calling us directly or reaching out on WhatsApp.</p>
+<a href="tel:+918860788535" class="btn btn-primary" style="width:100%;justify-content:center;margin-bottom:12px">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+Call: 08860788535
+</a>
+<a href="https://wa.me/918860788535" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="width:100%;justify-content:center">
+<svg viewBox="0 0 24 24" fill="#25D366" style="width:18px;height:18px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+WhatsApp Us
+</a>
+</div>
+<div class="appointment-info-card" style="margin-top:24px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--white)">
+<h4 style="color:var(--white);font-size:1.1rem;margin-bottom:8px">Visit Us Today</h4>
+<p style="color:rgba(255,255,255,.85);font-size:.9rem;margin-bottom:4px">631/1, Main 100 Ft Road</p>
+<p style="color:rgba(255,255,255,.85);font-size:.9rem;margin-bottom:4px">Shahdara, Delhi - 110032</p>
+<p style="color:rgba(255,255,255,.7);font-size:.8rem">Open: Mon - Sun, 9 AM - 9 PM</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a href="#hero" class="nav-logo" style="margin-bottom:16px">
+<div class="nav-logo-icon">D</div>
+<div>
+<div class="nav-logo-text" style="color:var(--white)">Dream Makeover</div>
+<span class="nav-logo-sub">Premium Salon</span>
+</div>
+</a>
+<p style="color:rgba(255,255,255,.6);font-size:.9rem;max-width:300px;line-height:1.8">Your trusted premium beauty salon in Shahdara, Delhi. Experience the art of beauty with our expert team.</p>
+<div class="footer-social">
+<a href="https://facebook.com/dreammakeover" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-link">
+<svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+</a>
+<a href="https://instagram.com/dreammakeover" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-link">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+</a>
+<a href="https://youtube.com/@dreammakeover" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-link">
+<svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="white"/></svg>
+</a>
+</div>
+</div>
+<div class="footer-links-col">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="#about">About Us</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#appointment">Book Appointment</a></li>
+</ul>
+</div>
+<div class="footer-links-col">
+<h4>Services</h4>
+<ul>
+<li><a href="#services">Haircut & Styling</a></li>
+<li><a href="#services">Hair Color</a></li>
+<li><a href="#services">Facial</a></li>
+<li><a href="#services">Bridal Makeup</a></li>
+<li><a href="#services">Manicure & Pedicure</a></li>
+</ul>
+</div>
+<div class="footer-links-col">
+<h4>Contact Info</h4>
+<ul>
+<li><a href="tel:+918860788535">08860788535</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&query=M7QX+PJ+Delhi" target="_blank" rel="noopener noreferrer">Shahdara, Delhi - 110032</a></li>
+<li>Plus Code: M7QX+PJ</li>
+<li>Mon - Sun: 9 AM - 9 PM</li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; <span id="footerYear"></span> Dream Makeover Salon. All rights reserved.</p>
+</div>
+</div>
+</footer>
+
+<!-- FORM SUCCESS MESSAGE -->
+<div class="form-success" id="formSuccess">
+<div class="form-success-content">
+<div class="form-success-icon">&#10003;</div>
+<h3>Appointment Booked!</h3>
+<p>We'll contact you shortly to confirm your booking.</p>
+<button onclick="closeSuccess()" class="btn btn-primary" style="margin-top:16px">Done</button>
+</div>
+</div>
+
+<script>
+(function(){
+document.getElementById('footerYear').textContent = new Date().getFullYear();
+var navbar = document.getElementById('navbar');
+var navToggle = document.getElementById('navToggle');
+var navLinks = document.getElementById('navLinks');
+var navOverlay = document.getElementById('navOverlay');
+
+window.addEventListener('scroll', function(){
+    if(window.scrollY > 50){ navbar.classList.add('scrolled'); }
+    else { navbar.classList.remove('scrolled'); }
+});
+
+function toggleNav(){
+    navToggle.classList.toggle('active');
+    navLinks.classList.toggle('active');
+    navOverlay.classList.toggle('active');
+    document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+}
+
+navToggle.addEventListener('click', toggleNav);
+navOverlay.addEventListener('click', toggleNav);
+
+document.querySelectorAll('.nav-links a').forEach(function(link){
+    link.addEventListener('click', function(){
+        navToggle.classList.remove('active');
+        navLinks.classList.remove('active');
+        navOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+    });
+});
+
+var revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
+var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+        if(entry.isIntersecting){ entry.target.classList.add('visible'); }
+    });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+revealElements.forEach(function(el){ observer.observe(el); });
+
+var galleryItems = document.querySelectorAll('.gallery-item');
+var lightbox = document.getElementById('lightbox');
+var lightboxClose = document.getElementById('lightboxClose');
+var lightboxTitle = document.getElementById('lightboxTitle');
+var lightboxDesc = document.getElementById('lightboxDesc');
+
+galleryItems.forEach(function(item){
+    item.addEventListener('click', function(){
+        var title = item.querySelector('.gallery-overlay h4').textContent;
+        var desc = item.querySelector('.gallery-overlay p').textContent;
+        var bg = item.getAttribute('data-color');
+        var img = item.querySelector('img');
+        var lightboxImg = document.getElementById('lightboxImg');
+        if(img){
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightboxImg.style.display = 'block';
+        } else {
+            lightboxImg.style.display = 'none';
+        }
+        lightboxTitle.textContent = title;
+        lightboxDesc.textContent = desc;
+        document.querySelector('.lightbox-placeholder').style.background = bg;
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    });
+});
+
+lightboxClose.addEventListener('click', function(){
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+});
+
+lightbox.addEventListener('click', function(e){
+    if(e.target === lightbox){
+        lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+});
+
+var dateInput = document.getElementById('date');
+if(dateInput){
+    var today = new Date().toISOString().split('T')[0];
+    dateInput.setAttribute('min', today);
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(function(anchor){
+    anchor.addEventListener('click', function(e){
+        e.preventDefault();
+        var target = document.querySelector(this.getAttribute('href'));
+        if(target){ target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+});
+
+var sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', function(){
+    var scrollY = window.pageYOffset;
+    sections.forEach(function(section){
+        var sectionHeight = section.offsetHeight;
+        var sectionTop = section.offsetTop - 100;
+        var sectionId = section.getAttribute('id');
+        var navLink = document.querySelector('.nav-links a[href="#' + sectionId + '"]');
+        if(navLink){
+            if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight){
+                document.querySelectorAll('.nav-links a').forEach(function(a){ a.classList.remove('active'); });
+                navLink.classList.add('active');
+            }
+        }
+    });
+});
+})();
+</script>
+
+<script>
+function handleSubmit(e){
+    e.preventDefault();
+    var form = document.getElementById('appointmentForm');
+    var groups = form.querySelectorAll('.form-group');
+    var valid = true;
+
+    groups.forEach(function(g){ g.classList.remove('has-error'); });
+
+    var name = document.getElementById('name');
+    if(!name.value.trim()){ name.closest('.form-group').classList.add('has-error'); valid = false; }
+
+    var phone = document.getElementById('phone');
+    if(!/^[0-9]{10}$/.test(phone.value)){ phone.closest('.form-group').classList.add('has-error'); valid = false; }
+
+    var service = document.getElementById('service');
+    if(!service.value){ service.closest('.form-group').classList.add('has-error'); valid = false; }
+
+    var date = document.getElementById('date');
+    if(!date.value){ date.closest('.form-group').classList.add('has-error'); valid = false; }
+
+    var time = document.getElementById('time');
+    if(!time.value){ time.closest('.form-group').classList.add('has-error'); valid = false; }
+
+    if(!valid) return;
+
+    document.getElementById('formSuccess').classList.add('active');
+    form.reset();
+}
+
+document.querySelectorAll('.form-group input, .form-group select').forEach(function(el){
+    el.addEventListener('input', function(){
+        this.closest('.form-group').classList.remove('has-error');
+    });
+});
+
+function closeSuccess(){
+    document.getElementById('formSuccess').classList.remove('active');
+}
+</script>
+</body>
+</html>
